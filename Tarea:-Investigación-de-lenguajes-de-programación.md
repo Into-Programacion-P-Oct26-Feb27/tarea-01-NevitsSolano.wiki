@@ -12,9 +12,9 @@ Investigar información básica sobre diferentes lenguajes de programación y ap
  
 **Característica principal:** Su simplicidad y legibilidad.
 
-**¿Para qué se utiliza actualmente?:** Para automatización, Análisis de datos, Servidores.
+**¿Para qué se utiliza actualmente?:** Se utiliza actualmente para el desarrollo web, la ciencia de datos y el aprendizaje automático.
 
-**¿Se sigue utilizando?:** Sí se lo sigue usando por ser popular en asear como desarrollo web análisis de datos etc.
+**¿Se sigue utilizando?:** Sí. Se lo sigue usando por ser popular en áreas como el desarrollo web, el análisis de datos, etc.
 
 **Ejemplo de uso:** Creación de aplicaciones , programas.
 
@@ -28,16 +28,15 @@ https://www.scielo.org.mx/scielo.php?pid=S2663-39812024000200137&script=sci_artt
 
 **Creador o institución:** James Gosling , Sun Microsystems.
 
-**¿Para qué fue creado?:** Fue creado para desarrollar programas que se pueda ejecutar en diferentes dispositivos y sistemas operativos
-Portabilidad conocida como: escribe una vez ejecuta en cualquier lugar.
+**¿Para qué fue creado?:** Fue creado para desarrollar programas que pudieran ejecutarse en diferentes plataformas, buscando que fueran independientes del sistema y de la arquitectura del equipo.
 
-**Característica principal:** Desarrollo aplicaciones, Paginas web, Aplicaciones Android.
+**Característica principal:** Su portabilidad e independencia de la plataforma, ya que sus programas pueden ejecutarse en diferentes sistemas mediante la máquina virtual de Java (JVM).
 
 **¿Para qué se utiliza actualmente?:** Se lo usa actualmente en Programas para escritorio, Sistemas de grandes empresas como bancos y compañías.
 
-**¿Se sigue utilizando?:** Si se lo sigue usando por su seguridad estabilidad y capacidad para manejar gran cantidad de transacciones.
+**¿Se sigue utilizando?:** Si. Se lo sigue usando por su seguridad estabilidad y capacidad para manejar gran cantidad de transacciones.
 
-**Ejemplo de uso:** Un ejemplo de su uso es en el sistema bancario de Starling Bank este mismo utiliza java en el backend de su sistema bancario.
+**Ejemplo de uso:** Desarrollo de aplicaciones de escritorio y sistemas de servidor.
 
 **Fuente:**
 
@@ -58,7 +57,7 @@ https://es.wikipedia.org/wiki/Java_(lenguaje_de_programaci%C3%B3n)
 
 **¿Para qué se utiliza actualmente?:** Se lo utiliza para desarrollar sistemas operativos o software de bajo nivel y recursos limitados.
 
-**¿Se sigue utilizando?:** Sí, Es utilizado para desarrollar sistemas operativos, controladores de hardware, microcontroladores y programas que necesitan mucha velocidad y eficiencia.
+**¿Se sigue utilizando?:** Sí. Es utilizado para desarrollar sistemas operativos, controladores de hardware, microcontroladores y programas que necesitan mucha velocidad y eficiencia.
 
 **Ejemplo de uso:** Se emplea su uso en equipos electrónicos, automóviles, dispositivos industriales y componentes de programas como bases de datos y navegadores web como: Mozilla Firefox , PostgreSQL , Linux.
 
@@ -69,7 +68,7 @@ https://es.wikipedia.org/wiki/C_(lenguaje_de_programaci%C3%B3n)
 https://books.google.com.ec/books?hl=es&lr=&id=GESGEQAAQBAJ&oi=fnd&pg=PA25&dq=Creacion+del+lenguaje+de+codigo+C&ots=NJv_JWLEd9&sig=2u-TC9JArTUjRBkHwzR63gjVYzQ&redir_esc=y#v=onepage&q&f=false
 
 # C++
-**Año de Creación:** 1980.
+**Año de Creación:** 1983.
 
 **Creador o institución:** Bjarne Stroustrup, en los laboratorios AT&T.
 
@@ -111,7 +110,7 @@ https://www.php.net/manual/es/history.php.php
 
 **Año de creación:** 1993.
 
-**Creador o institicuión:** Yukihiro Matsumoto, programador japonés.
+**Creador o institución:** Yukihiro Matsumoto, programador japonés.
 
 **¿Para que fue creado?:** Para desarrollar un lenguaje de scripting orientado a objetos, fácil de utilizar y con una sintaxis sencilla y natural.
 
@@ -198,7 +197,7 @@ FORTRAN, creado en 1957 por IBM. Fue uno de los primeros lenguajes de alto nivel
 
 **¿Cuál es el lenguaje más reciente?**
 
-Ruby, creado en 1995 por Yukihiro Matsumoto. Se creó buscando que programar fuera más sencillo y práctico, además de permitir trabajar fácilmente con la programación orientada a objetos.
+El lenguaje más reciente de este grupo es Ruby, presentado oficialmente en 1995 por Yukihiro Matsumoto. Comparte año de lanzamiento con Java y PHP (ambos de 1995), pero su diseño y consolidación como ecosistema ocurrieron en la parte final de ese período.
 
 **¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?**
 
@@ -207,3 +206,5 @@ Creo que siguen utilizándose porque fueron usados durante muchos años para cre
 **¿Cómo comprobó que la información encontrada era confiable?**
 
 Comprobé la información comparándola entre diferentes fuentes y páginas relacionadas con programación. También tuve en cuenta que los datos coincidieran, especialmente las fechas de creación, los autores y las características de cada lenguaje.
+
+**INTEGRANTES:** - Steeven Briceño - Stiven Solano - Gabriel Calva
